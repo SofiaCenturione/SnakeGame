@@ -168,5 +168,6 @@ buttonPlay.addEventListener("click", () => {
     menu.style.display = "none"
     canvas.style.filter = "none"
     snake = [initialPosition]
+    scoreDiv.style.display = "flex"
 })
 
